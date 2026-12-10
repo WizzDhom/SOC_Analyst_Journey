@@ -33,7 +33,7 @@ The observed traffic pattern is suspicious and may indicate reconnaissance activ
 
 However, the available evidence does not establish whether the activity was malicious or an authorized security scan.
 
-## 5. Recommended Actions
+## 5. Recommended Actions.
 
 1. Identify the source device and verify its ownership.
 2. Determine whether network scanning was authorized.
